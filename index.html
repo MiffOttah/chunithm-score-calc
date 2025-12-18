@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <title>Chunithm Score Calculator</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <style>
+    * {
+      font-family: sans-serif;
+    }
+
+    input {
+      width: 5em;
+    }
+
+    tbody *,
+    tfoot * {
+      text-align: right;
+    }
+
+    #letter {
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body>
+  <form>
+    <table>
+      <thead>
+        <tr>
+          <th>&nbsp;</th>
+          <th>Count</th>
+          <th>Score per</th>
+          <th>Score total</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th>Justice Critical</th>
+          <td><input type="number" id="jc-count" name="jc"></td>
+          <td><output id="jc-each"></output></td>
+          <td><output id="jc-score"></output></td>
+        </tr>
+        <tr>
+          <th>Justice</th>
+          <td><input type="number" id="justice-count" name="justice"></td>
+          <td><output id="justice-each"></output></td>
+          <td><output id="justice-score"></output></td>
+        </tr>
+        <tr>
+          <th>Attack</th>
+          <td><input type="number" id="attack-count" name="attack"></td>
+          <td><output id="attack-each"></output></td>
+          <td><output id="attack-score"></output></td>
+        </tr>
+        <tr>
+          <th>Miss</th>
+          <td><input type="number" id="miss-count" name="miss"></td>
+          <td>0</td>
+          <td>0</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <th>Total</th>
+          <td><output id="total-count"></output></td>
+          <td>&nbsp;</td>
+          <td><output id="total-score"></output></td>
+          <td><output id="letter"></output></td>
+        </tr>
+      </tfoot>
+    </table>
+  </form>
+
+  <script src="scorecalc.js"></script>
+</body>
+
+</html>
